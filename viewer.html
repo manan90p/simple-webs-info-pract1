@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF Viewer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="viewer.css" />
+  </head>
+  <body>
+    <div class="viewer">
+      <div id="pdfContainer" class="pdf-container" aria-live="polite"></div>
+    </div>
+
+    <div class="zoom-controls" aria-label="Zoom controls">
+      <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
+      <span id="zoomLabel">100%</span>
+      <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
+    </div>
+
+    <script type="module" src="viewer.js"></script>
+  </body>
+</html>

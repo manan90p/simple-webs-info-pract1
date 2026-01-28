@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manan Patel — Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Background canvas for the animated triangles. -->
+    <canvas id="field"></canvas>
+
+    <!-- Simple nav for switching views (Home / Writing). -->
+    <nav class="top-nav">
+      <button class="nav-btn is-active" data-view="home">Home</button>
+      <button class="nav-btn" data-view="writing">Writing</button>
+    </nav>
+
+    <!-- Home view -->
+    <main class="view view-home is-visible" data-view="home">
+      <section class="intro">
+        <!-- Edit the name + bio below. -->
+        <h1 class="name">Manan Patel</h1>
+        <p class="bio">
+          I’m a junior at Vanderbilt studying economics. I'm interested in using economic models, math,
+          and technology to understand financial markets. I use this page to share the
+          projects I've been working on and the ideas that interest me.
+        </p>
+      </section>
+    </main>
+
+    <!-- Writing view -->
+    <main class="view view-writing" data-view="writing" hidden>
+      <section class="writing">
+        <!-- Add more <details> blocks for more PDF articles. -->
+        <details class="article">
+          <!-- Step 1: Put your PDF file in this same folder (next to index.html). -->
+          <!-- Step 2: Replace "my-first-article.pdf" below with your real PDF filename. -->
+          <!-- Step 3: Update the title text to match your article. -->
+          <summary>Instrumental variables in Banking and Financial Economics</summary>
+          <div class="article-detail">
+            <h3>Instrumental variables in Banking and Financial Economics</h3>
+            <p class="article-note">
+            
+            </p>
+
+            <!-- The custom PDF viewer (no toolbar) -->
+            <!-- Step 4: Keep the filename below in sync with your PDF file. -->
+            <iframe
+              class="pdf-frame"
+              src="viewer.html?file=econpaper.pdf"
+              title="Instrumental variables in Banking and Financial Economics"
+              loading="lazy"
+            ></iframe>
+
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
